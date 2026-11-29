@@ -4,7 +4,7 @@ This is my Network Automation Repo
 <<<<<<< HEAD
 Author: Anujith_Shetty
 =======
-Author: Anujith_Shettyco
+Author: Anujith_Shetty
 <br>
 https://git-scm.com/install/windows
 <br>
